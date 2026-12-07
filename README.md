@@ -161,7 +161,9 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 **## Output**
 
-<img width="1364" height="768" alt="image" src="https://github.com/user-attachments/assets/9240e37f-222e-48fa-99d7-764d10942c1b" />
+
+<img width="1364" height="768" alt="image" src="https://github.com/user-attachments/assets/ed2f5427-24c5-4493-9b44-bc269c105f30" />
+
 
 
 
